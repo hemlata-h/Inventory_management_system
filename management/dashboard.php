@@ -1,7 +1,7 @@
 <?php
-
-include('../includes/header.php');
-include('../includes/sidebar.php');
+// include './cons.php';
+include __DIR__.'/header.php';
+// include __DIR__.'/sidebar.php';
 
 $productCount = 0;
 $supplierCount = 0;
@@ -44,4 +44,4 @@ $lowStock = 0;
 <?php endif; ?>
 
 
-<?php include('../includes/footer.php'); ?>
+<?php include __DIR__.'/footer.php'; ?>

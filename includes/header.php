@@ -44,20 +44,4 @@ include __DIR__ . '/../functions.php';
     var SITE_URL = "<?php echo SITE_URL ; ?>";
 </script>
 
-<nav class="navbar navbar-dark bg-dark">
-  <div class="container">
-    <button class="navbar-toggler me-2" type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#sidebarMenu"
-        aria-controls="sidebarMenu"
-        aria-expanded="false"
-        aria-label="Toggle sidebar">
-    <span class="navbar-toggler-icon"></span>
-</button>
 
-    <a class="navbar-brand" href="../dashboard.php">Inventory</a>
-    <a class="btn btn-danger btn-sm" href="../auth/logout.php">Logout</a>
-  </div>
-</nav>
-
-<div class="container mt-4">

@@ -1,24 +1,9 @@
 <?php
 include('../../includes/header.php');
-// if ($_SERVER["REQUEST_METHOD"] == "POST") {
-//     // echo "<pre>";
-//     // print_r($_POST);
-//     // die;
-//     $email = $_POST['email'];
-//     $password = $_POST['password'];
-
-//     $stmt = $conn->prepare("SELECT * FROM users WHERE email = ?");
-//     $stmt->execute([$email]);
-//     $user = $stmt->fetch();
-
-//     if ($user && password_verify($password, $user['password'])) {
-//         $_SESSION['user_id'] = $user['id'];
-//         $_SESSION['role'] = $user['role'];
-//         header("Location: ../dashboard.php");
-//     } else {
-//         $error = "Invalid login details";
-//     }
-// }
+if(isset($_SESSION['user_det'])){
+   header("Location:".SITE_URL.'/dashboard.php');
+   exit;
+}
 ?>
 
 <div class="col-md-4 mx-auto">

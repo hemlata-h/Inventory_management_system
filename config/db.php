@@ -1,4 +1,5 @@
 <?php
+include_once  __DIR__ . '/../cons.php';
 
 $host   = HOST;
 $dbname = DB_NAME;
