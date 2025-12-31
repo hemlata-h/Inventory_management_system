@@ -19,7 +19,7 @@
     define('HOST','localhost');
     define('DB_NAME','inventory_db');
     define('USER','root');
-  
+    define('ENCRYPTION_KEY', "K&I^N&G)I(T*W)3K4EY*&BBA");
 
 
 ?>

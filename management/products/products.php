@@ -1,7 +1,7 @@
 <?php
 include __DIR__ . '/../header.php';
 
-
+$Encryption = new Encryption();
 $page_data = get_product_pagging_list();
 $category_data = get_category_list();
 $supplier_data = get_supplier_list();
@@ -16,7 +16,19 @@ if(isset($max_productId['next_id'])){
 // die;
 
 ?>
-
+	<div class="modal fade" tabindex="-1" role="dialog" id="edit_prod">
+		<div class="modal-dialog" role="document">
+			<div class="modal-content">
+				<div class="modal-header">
+					<h5 class="modal-title">Edit Product</h5>
+					<button type="button" class="close close_modal" data-dismiss="modal" aria-label="Close">
+						<span aria-hidden="true">&times;</span>
+					</button>
+				</div>
+				<div class="modal-body"></div>
+			</div>
+		</div>
+	</div>
 <div class="container-fluid">
   <div class="row">
 
@@ -69,6 +81,7 @@ if(isset($max_productId['next_id'])){
                      
                 ?>
                 <tr>
+                <input type="hidden" name="product_id" value="<?php echo $Encryption->encode($pagg_row['id'] ?? '') ; ?>"> 
                 <td><?php echo $pagg_row['product_sku']  ?? '' ?></td>
                 <td><?php echo $pagg_row['product_name'] ?? '' ?></td>
                 <td><?php echo $pagg_row['category_name'] ?? '' ?></td>
@@ -76,12 +89,14 @@ if(isset($max_productId['next_id'])){
                 <td><?php echo $pagg_row['quantity'] ?? '' ?></td>
                 <td><?php echo $pagg_row['price'] ?? '' ?></td>
                 <td>
-                  <button class="btn btn-sm btn-warning">
+                  <div class="d-flex">
+                  <button class="btn btn-sm prd-action-btn" data-type="1">
                     <i class="bi bi-pencil"></i>
                   </button>
-                  <button class="btn btn-sm btn-danger">
+                  <button class="btn btn-sm prd-action-btn" data-type="2">
                     <i class="bi bi-trash"></i>
                   </button>
+                  </div>
                 </td>
                 </tr>
                         
